@@ -16,7 +16,7 @@ namespace YMH219_FaceRecognition
     public class YuzTaniyici : IDisposable
     {
         public const int YuzBoyutu = 200;        // tüm yüzler 200x200'e getirilir
-        public const double TanimaEsigi = 80;    // bu mesafenin üstü "Bilinmiyor"
+        public const double TanimaEsigi = 50;    // bu mesafenin üstü "Bilinmiyor"
 
         private LBPHFaceRecognizer? model;
         private List<string> etiketAdlari = new();
